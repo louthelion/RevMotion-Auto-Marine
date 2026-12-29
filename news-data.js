@@ -38,11 +38,56 @@
         the source / sourceDate fields, in plain text.
      4. Keep old stories in the file — they are the archive. */
 var REVMOTION_NEWS_EDITION = {
-  dateISO: "2026-11-20",
-  dateDisplay: "Friday, November 20, 2026"
+  dateISO: "2026-12-29",
+  dateDisplay: "Tuesday, December 29, 2026"
 };
 
 var REVMOTION_NEWS = [
+  {
+    id: "clearwater-seminole-boat-ramp-rebuild-2026-12-29",
+    lane: "central-florida",
+    headline: "Clearwater to close all eight Seminole Street boat ramp lanes for a rebuild",
+    dateISO: "2026-12-29",
+    dateDisplay: "December 29, 2026",
+    body: [
+      "Clearwater is planning to shut all eight launch lanes at its Seminole Street Boat Ramp, at 201 Seminole Street, for up to 45 days while workers replace the underwater concrete ramps. The Walls Report, reporting from Clearwater City Council and city records on December 28, 2026, said the City Council unanimously approved the restoration contract. City staff is aiming for a February start.",
+      "The restoration contract, for $1,227,273.23, goes to Florida Solid Solutions LLC, doing business as Florida Seawall Solutions, of High Springs, Florida, after the city received four bids. The city put the total restoration project budget at $6,752,000, including $5 million from Penny for Pinellas and $1,752,000 from the city's General Fund. Those are public project figures reported by the source, not prices for any company service.",
+      "City marine and aviation staff estimated that closing all the ramps together would save about $443,000 compared with the lowest bid to build in phases, and the contractor plans to pour concrete in place to speed up the job. The existing submerged concrete has deteriorated and cracked; the work includes replacing it, stabilizing the material beneath the ramps and protecting against erosion. An earlier phase addressed the floating docks and above-water parts of the ramps.",
+      "The entire contract allows 180 calendar days from the notice to proceed, and the contractor and the city will set the schedule after that notice. The city plans to alert users before the closure, and staff told council the marinas would remain unaffected. The exact closure date was not yet confirmed in the report, so boaters should watch for the city's own notice before planning a launch there."
+    ],
+    source: "The Walls Report",
+    sourceDate: "December 28, 2026"
+  },
+  {
+    id: "bugatti-w16-mistral-royale-2026-12-29",
+    lane: "coming",
+    headline: "Bugatti reveals one-off W16 Mistral Royale painted like a Type 41 Royale",
+    dateISO: "2026-12-29",
+    dateDisplay: "December 29, 2026",
+    body: [
+      "Bugatti showed the W16 Mistral Royale on December 22, 2026, a one-off roadster built through its Sur Mesure programme. Revline Drive reported that a Bugatti customer was looking around the company's Remise Nord building in Molsheim when he saw the Type 41 Royale Binder Coupé de Ville, liked it enough to order a W16 Mistral in its colours, and that this car is the only one.",
+      "The car it copies began as a roadster for Armand Esders, a French textile industrialist, and the Paris coachbuilder Henri Binder later rebodied it as a Coupé de Ville in light silver and deep blue, over a chassis painted red. The Mistral uses all three colours: the body is Argent Silver, the front splitter, sills and rear diffuser are blue-tinted carbon that Bugatti calls Blue Royale Carbon, and the red is in thin lines around the wheels and along the lower front edge. Revline Drive noted that splitting the paint was harder than it sounds, because on a Mistral the C-shaped line along the side is pressed into the bodywork, so the only place to divide the colours is horizontally.",
+      "Inside and on the details, the Royale theme continues. The Royale was the first Bugatti to wear Rembrandt Bugatti's Dancing Elephant as a radiator mascot, and here it is milled into the aluminium engine cover and filled in with Royal Blue. The interior blue, named Bleu Roi, came from the exact shade of a presentation case for a book about the Chiron — the leather on the case had changed colour over the years, no existing sample matched, and Bugatti kept making samples until the customer was happy. The door panels and centre tunnel are white woven leather, the gear selector is wood, and the outline of the Binder car is milled into the knee pads and appears again on the armrest.",
+      "Under the cover, the engineering is standard Mistral: the 8.0-litre quad-turbo W16 makes 1,600 PS. Bugatti has not announced the price or named the owner, and no price is stated here. This story is news and information only."
+    ],
+    source: "Revline Drive, citing Bugatti",
+    sourceDate: "December 22, 2026"
+  },
+  {
+    id: "miami-gale-warning-christmas-2026-12-29",
+    lane: "central-florida",
+    headline: "Gale warning off Miami on Christmas Day: seas built to 9 to 13 feet, occasionally 17, that night",
+    dateISO: "2026-12-29",
+    dateDisplay: "December 29, 2026",
+    body: [
+      "The National Weather Service in Miami, in its 2:41 a.m. coastal waters forecast on Christmas Day, replaced the previous Gale Watch with a Gale Warning in effect through that evening for the waters from Deerfield Beach to Ocean Reef. SFL Today reported on December 25, 2026, that the day ran north winds 25 to 30 knots, with seas 5 to 7 feet, occasionally to 9, building to 8 to 11 feet, occasionally to 14, that afternoon — and that the night was the peak.",
+      "For the Miami zone — Deerfield Beach to Ocean Reef, out 20 nautical miles — the forecast carried northeast winds 25 to 30 knots that night, diminishing to 20 to 25 after midnight, seas 9 to 13 feet, occasionally to 17, subsiding to 8 to 11 feet, occasionally to 14, after midnight, wave detail north 12 feet at 9 seconds, and the Intracoastal very rough in exposed areas. Biscayne Bay was no refuge either: a Small Craft Advisory was in effect through Saturday morning, with north winds 20 to 25 knots and rough conditions that day and night, easing only to choppy on Saturday.",
+      "One zone north, Jupiter Inlet to Deerfield Beach also carried the Gale Warning through that evening, with north winds 25 to 30 knots, seas building to 9 to 12 feet, occasionally to 15, that afternoon, and that night northeast 20 to 25 knots with gusts to 30 and seas 8 to 11 feet, occasionally to 14. Even Lake Okeechobee was posted with a Small Craft Advisory through late that night, north winds 20 to 25 knots and rough lake waters. The synopsis described gale conditions in the Atlantic and Gulf waters that day and hazardous marine conditions through at least Saturday, with Gulf Stream hazards of northerly winds 25 to 35 knots and seas 8 to 14 feet.",
+      "The lay-down was real but slow, according to the same forecast as reported: Saturday off Miami still ran northeast 20 to 25 knots and seas 7 to 10 feet, occasionally to 13, and the first honest window on the board was Sunday — northeast 10 to 15 knots, seas 2 to 4 feet, occasionally to 5, and a light chop on the Intracoastal, with a chance of showers. This is a dated December 25 forecast, reported here as information about that holiday period; it is not a current forecast for December 29, and boaters should check the latest National Weather Service forecast before going out."
+    ],
+    source: "SFL Today, citing National Weather Service Miami coastal waters forecast, 2:41 a.m. EST, December 25, 2026",
+    sourceDate: "December 25, 2026"
+  },
   {
     id: "market-wrap-2026-11-20",
     lane: "market",
