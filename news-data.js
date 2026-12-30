@@ -38,11 +38,71 @@
         the source / sourceDate fields, in plain text.
      4. Keep old stories in the file — they are the archive. */
 var REVMOTION_NEWS_EDITION = {
-  dateISO: "2026-12-29",
-  dateDisplay: "Tuesday, December 29, 2026"
+  dateISO: "2026-12-30",
+  dateDisplay: "Wednesday, December 30, 2026"
 };
 
 var REVMOTION_NEWS = [
+  {
+    id: "miami-beach-charter-boat-channel-marker-2026-12-30",
+    lane: "central-florida",
+    headline: "Miami Beach charter boat hits a channel marker in Biscayne Bay; two people taken to hospitals",
+    dateISO: "2026-12-30",
+    dateDisplay: "December 30, 2026",
+    body: [
+      "A charter boat with seven people aboard hit a channel marker in northern Biscayne Bay at about 3:30 p.m. on Monday, December 28, near Normandy Shores, a Miami Beach neighborhood close to the Kennedy Causeway. Hullside reported on December 29 that two of the seven were taken to hospitals, one of them declared a trauma alert, and that everyone who had been on the boat was accounted for, according to Miami Beach Fire officials. The Florida Fish and Wildlife Conservation Commission (FWC) is investigating, and no cause has been reported.",
+      "Medics took one person to the Ryder Trauma Center at Jackson Memorial Hospital and the other to Mount Sinai Medical Center, Local 10 reported, and its helicopter filmed emergency crews at a dock with the damaged boat. Miami-Dade Fire Rescue paramedics had responded to reports of injured people, NBC 6 South Florida said, and WSVN also described the boat as a charter. As of early Tuesday, none of the three stations' reports said how badly the two were hurt or whether they were passengers or crew, and the boat and the company that ran the trip were not named.",
+      "For context, hitting a fixed object was the most common primary type of reportable boating accident in Florida in 2025. FWC's 2025 Boating Accident Statistical Report counted 243 such collisions out of 694 cases, or 35 percent, with collisions between vessels second at 156 and no other type passing 40. FWC's glossary counts anything fixed above or below the water, so that total is not limited to channel markers and says nothing about what happened on Monday. Miami-Dade County had the second-most reportable accidents of any Florida county, behind Monroe County, which covers the Keys.",
+      "A vessel that hits a navigation marker can also owe the Coast Guard a report: a federal rule, 33 CFR 70.05-20, requires one when the marker is a federal aid to navigation or one of the private aids the federal rules cover, and the news reports do not say who maintains this marker. This story is news and information only; the cause of Monday's crash is for the FWC investigation to determine."
+    ],
+    source: "Hullside, citing Local 10, NBC 6 South Florida, WSVN and the FWC 2025 Boating Accident Statistical Report",
+    sourceDate: "December 29, 2026"
+  },
+  {
+    id: "miami-small-craft-advisory-ends-dec-28-2026-12-30",
+    lane: "central-florida",
+    headline: "Off Miami, a Small Craft Advisory ended at 10 a.m. Monday and Tuesday was the cleanest window before a New Year's Eve build",
+    dateISO: "2026-12-30",
+    dateDisplay: "December 30, 2026",
+    body: [
+      "The National Weather Service in Miami, in its 2:41 a.m. coastal waters forecast on Monday, December 28, kept a Small Craft Advisory in effect until 10 a.m. that morning for the waters from Deerfield Beach to Ocean Reef, out 20 nautical miles — the tail of a passing cold front. SFL Today reported that Monday ran north winds 15 to 20 knots, diminishing to 10 to 15 in the afternoon, with seas 3 to 5 feet, occasionally to 6, wave detail north 5 feet at 6 seconds, and the Intracoastal at a moderate chop. The synopsis named strengthening northwesterly winds in the wake of the front, with advisory conditions across the Atlantic waters through the morning and Gulf Stream hazards of a moderate to fresh breeze with seas of 3 to 6 feet, easing to 3 to 5 feet in the afternoon.",
+      "Monday night was the first ease: north winds 5 to 10 knots, seas 2 to 4 feet, occasionally to 5, and the Intracoastal down to a light chop. Tuesday, December 29, held that window — northwest winds 10 to 15 knots, seas 2 to 4 feet, occasionally to 5, wave detail north 4 feet at 8 seconds, and a light chop inside — and the synopsis called for marine conditions to improve on Tuesday with seas decreasing to 2 to 4 feet.",
+      "The build returns after that, on the same forecast as reported: Tuesday night seas back to 3 to 5 feet, Wednesday northeast 10 to 15 knots and 3 to 5 feet, and Wednesday night — New Year's Eve — northeast 15 to 20 knots with seas 4 to 6 feet, occasionally to 8, choppy in exposed areas on the Intracoastal, with a chance of showers late. Thursday held the same 4 to 6 feet before Friday eased to 3 to 5 feet.",
+      "The same report re-verified the South Florida boat-show calendar: the Discover Boating Miami International Boat Show runs February 10–14, 2027, in Miami Beach, the Palm Beach International Boat Show follows March 17–21, 2027, along Flagler Drive in West Palm Beach, and the Fort Lauderdale International Boat Show returns October 27–31, 2027. This story reports a dated December 28 forecast as information about this holiday week; it is not a current forecast for December 30, and boaters should check the latest National Weather Service forecast before going out."
+    ],
+    source: "SFL Today, citing National Weather Service Miami coastal waters forecast, 2:41 a.m. EST, December 28, 2026",
+    sourceDate: "December 28, 2026"
+  },
+  {
+    id: "ford-f-series-50-years-2026-12-30",
+    lane: "world",
+    headline: "Ford says the F-Series will finish 2026 as America's best-selling truck for a 50th straight year",
+    dateISO: "2026-12-30",
+    dateDisplay: "December 30, 2026",
+    body: [
+      "Ford said on December 29 that its F-Series is expected to finish 2026 as America's best-selling truck brand for the 50th consecutive year, a streak the company and its coverage date to 1977, with more than 34 million F-Series trucks sold in that time. CarBuzz reported that Ford called the result with three sales days still left in the year, basing the claim on industry-reported data from 1977 through November 2026, and that a Chevrolet comeback in the final month looked very unlikely on those numbers.",
+      "Through November 2026, customers purchased 702,427 F-Series trucks in the United States, Ford said in its statement, quoted by the Detroit Free Press: each one a choice of F-150 or Super Duty, a pickup or a chassis cab. Ford spokesman Said Deep told the Free Press that early estimates show the year finishing with more than 780,000 F-Series sold, and that Ford expects its 2026 lead to extend to about 220,000 trucks over the Chevrolet Silverado and 345,000 over Ram. Ford's statement called 50 years as America's best-selling truck an achievement worth celebrating, but not a finish line, with the company's focus already on the next 50 years.",
+      "The title depends on how trucks are counted, and both Detroit rivals claim a version of it. Ford combines all F-Series sales, including the F-250, F-350 and F-450 Super Duty, so the Chevrolet Silverado 1500 alone could still outsell the F-150 by itself. General Motors combines Chevrolet Silverado and GMC Sierra sales and claims the company-level lead. Cox Automotive spokesman Mark Schirmer summed the split up for the Free Press this way: the Ford F-Series is the best-selling pickup in America, and General Motors sells the most full-size pickup trucks in total. Through September 2026, CarBuzz put Ford at 561,508 F-Series sales, against 325,348 pickups for Ram and 413,383 for the Chevrolet Silverado lines combined.",
+      "What comes next, on CarBuzz's reporting, is continuity rather than a redesign: changes for 2027 to the F-Series and its Raptor variant were minor, and Ford is expected sometime in 2027 to bring back the Lightning name on an extended-range electric pickup, with a gasoline engine carried to keep a medium-sized battery charged. Those are reported expectations for a future model, not an announcement of a truck on sale today. Final full-year 2026 sales totals have not yet been published; Ford's 50-year claim rests on its estimates and the November lead."
+    ],
+    source: "Detroit Free Press and CarBuzz, reporting Ford's December 29, 2026 statement",
+    sourceDate: "December 29, 2026"
+  },
+  {
+    id: "nissan-kicks-sentra-rearview-camera-recall-2026-12-30",
+    lane: "world",
+    headline: "Nissan recalls 196,617 Kicks and Sentra cars from 2026 because the rearview camera can go blank or distorted",
+    dateISO: "2026-12-30",
+    dateDisplay: "December 30, 2026",
+    body: [
+      "Nissan North America is recalling 196,617 model-year 2026 Kicks and Sentra vehicles in the United States because a software error may cause the rearview camera to intermittently display a blank or distorted image. The National Highway Traffic Safety Administration (NHTSA) acknowledged the recall in a letter dated December 28, 2026, under campaign number 26V833; Nissan's own number for the recall is R26B9. The recall covers 98,967 Kicks and 97,650 Sentra vehicles.",
+      "The defect, described in Nissan's Part 573 safety recall report to NHTSA, is a software logic error inside the LG DA2.0 audio display controller. It can disrupt camera signal processing or stop the screen from switching to the rearview camera display after a particular sequence at vehicle start-up, so the image may be unavailable, delayed, distorted or intermittently blank when the vehicle is shifted into Reverse. The component is listed in the federal filing as back-over prevention software, under Federal Motor Vehicle Safety Standard 111.",
+      "The affected Kicks were built from May 16, 2025, to July 7, 2026, and the affected Sentras from October 20, 2025, to July 1, 2026, at Nissan's Aguascalientes plants in Mexico, in vehicles equipped with the LG DA2.0 audio display system. Nissan's report logged six technical reports and 37 warranty claims received between October 19, 2025, and November 1, 2026, and reported no accidents or injuries connected with the issue. Nissan decided to conduct the recall on December 15, 2026.",
+      "The remedy is a software update, not a parts replacement: dealers will update the AV Controller Assembly software, free of charge, using a USB drive at a dealership visit — the update is not delivered over the air — and Nissan's report estimates the work at less than 30 minutes. Vehicle identification numbers in this recall became searchable on NHTSA.gov on December 18, 2026, and owner notification letters are expected to be mailed starting January 29, 2027. Owners may contact Nissan customer service at 1-800-647-7261. This story is safety information only."
+    ],
+    source: "National Highway Traffic Safety Administration recall acknowledgement and Nissan Part 573 report, campaign 26V833",
+    sourceDate: "December 28, 2026"
+  },
   {
     id: "clearwater-seminole-boat-ramp-rebuild-2026-12-29",
     lane: "central-florida",
