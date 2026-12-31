@@ -38,11 +38,71 @@
         the source / sourceDate fields, in plain text.
      4. Keep old stories in the file — they are the archive. */
 var REVMOTION_NEWS_EDITION = {
-  dateISO: "2026-12-30",
-  dateDisplay: "Wednesday, December 30, 2026"
+  dateISO: "2026-12-31",
+  dateDisplay: "Thursday, December 31, 2026"
 };
 
 var REVMOTION_NEWS = [
+  {
+    id: "fort-lauderdale-small-craft-advisory-new-years-eve-2026-12-31",
+    lane: "central-florida",
+    headline: "Off Fort Lauderdale, a Small Craft Advisory runs through New Year's Eve evening as seas build to 6 to 9 feet, occasionally 11",
+    dateISO: "2026-12-31",
+    dateDisplay: "December 31, 2026",
+    body: [
+      "The National Weather Service in Miami, in its 2:36 a.m. coastal waters forecast on Wednesday, December 30, put a Small Craft Advisory in effect from 3 p.m. that afternoon through Thursday evening for the waters from Deerfield Beach to Ocean Reef, out 20 nautical miles. SFL Today reported that Wednesday ran north winds 10 to 15 knots, becoming northeast 15 to 20 in the afternoon, with seas 4 to 6 feet, occasionally to 8, wave detail north 6 feet at 6 seconds and west 3 feet at 4 seconds, and the Intracoastal Waterway at a moderate chop, with showers likely late in the day.",
+      "Wednesday night stepped up: northeast winds 20 to 25 knots, seas 5 to 8 feet, occasionally to 10, wave detail northeast 8 feet at 7 seconds, and the Intracoastal still at a moderate chop. The forecast synopsis put Atlantic seas at 3 to 5 feet for most of Wednesday, rising to 6 to 8 feet by evening and into the night, with Gulf Stream hazards of sustained winds 20 to 25 knots and seas of 6 to 8 feet beginning Wednesday night. The west wall of the Gulf Stream sat 7 nautical miles east of Port Everglades, on the forecast's December 28 fix.",
+      "Thursday, December 31 — New Year's Eve — is the peak on this forecast: northeast winds 20 to 25 knots and seas 6 to 9 feet, occasionally to 11, wave detail north 9 feet at 7 seconds, the Intracoastal at a moderate chop and a chance of showers until late afternoon. Thursday night holds the same 6 to 9 feet, occasionally to 11, with the Intracoastal rough in exposed areas. Friday, New Year's Day, eases only a notch, to northeast 15 to 20 knots and seas 5 to 7 feet, occasionally to 9.",
+      "The first real window back, on the same forecast, is the weekend: Saturday northeast 10 to 15 knots with seas 2 to 4 feet, occasionally to 5, and Sunday east 10 to 15 knots with seas 2 to 3 feet. This story reports a dated December 30 forecast as information about the New Year's Eve period; it is not a current forecast for December 31, and boaters should check the latest National Weather Service forecast before going out."
+    ],
+    source: "SFL Today, citing National Weather Service Miami coastal waters forecast, 2:36 a.m. EST, December 30, 2026",
+    sourceDate: "December 30, 2026"
+  },
+  {
+    id: "orlando-i4-sr535-ramps-closed-january-8-2026-12-31",
+    lane: "central-florida",
+    headline: "Orlando drivers: I-4 ramps at SR 535 in Lake Buena Vista stay closed through January 8, and some downtown SR 408 work ends today",
+    dateISO: "2026-12-31",
+    dateDisplay: "December 31, 2026",
+    body: [
+      "Holiday-week drivers using Interstate 4 at Lake Buena Vista face a continuous closure of the SR 535 ramps in both directions, posted on the Florida Department of Transportation's CFLRoads lane-closure list for Orange County from December 27, 2026, through January 8, 2027. Orlando Citizen, reporting from the list at its 6:30 a.m. check on Wednesday, December 30, said the listing offers no detour text for the SR 535 ramps. A second I-4 item runs on a daytime clock: a northbound single-lane closure from SR 528 to north of Sand Lake Road, posted December 28 through January 4, from 7 a.m. to 7 p.m.",
+      "Downtown, the Central Florida Expressway Authority's SR 408 alerts divide the calendar between work ending December 31 and work running into the new year. Two daytime Carter Street single-lane closures — Tampa Avenue to Rio Grande Avenue, and Orange Blossom Trail to Hicks Avenue — run December 28 to 31, from 7:30 a.m. to 4:30 p.m., alongside a continuous Carter Street single-lane closure from Rio Grande Avenue to Orange Blossom Trail, posted from 7 a.m. December 7 to 7 a.m. December 31, and a Long Street daytime lane closure running December 28 to 31.",
+      "Longer work stays in place well past New Year's Day. Eastbound Anderson Street work runs from November 2 to January 31, 2027, and the Long Street road closure runs from October 5, 2026, to January 31, 2027. The Authority's miscellaneous-projects ramp lane closures reached their final posted day on Wednesday, December 30: SR 429 ramp lane closures at CR 437, West Road, Plant Street, New Independence Parkway, Schofield Road and CR 535, and SR 528 ramp lane closures at Dallas Boulevard, Innovation Way, the Goldenrod Road toll plaza, Tradeport Drive and Boggy Creek Road, all listed December 28 to 30, 6:30 a.m. to 6:30 p.m. each day. No SR 417 alert appeared in the lists checked.",
+      "Two other project notes round out the picture from the same check. In Sanford, School Street remains under a continuous closure from December 27 to January 3, from North Elder Road to U.S. 17, for the I-4 Truck Parking project, with the project page posting a detour via Orange Boulevard and North Elder Road. On SR 19 at Cherry Lake Road, nightly single-lane paving closures with flagging, 7 p.m. to 7 a.m., ran December 28 through the morning of December 30, and no Wednesday-night closure was listed in that entry. Closure dates and hours can change, so drivers should check the current FDOT and CFX lists before a trip. This story is road information only."
+    ],
+    source: "Orlando Citizen, citing FDOT District 5 / CFLRoads Orange County lane-closure list and Central Florida Expressway Authority alert lists, read December 30, 2026",
+    sourceDate: "December 30, 2026"
+  },
+  {
+    id: "kia-telluride-soul-instrument-panel-recall-2026-12-31",
+    lane: "world",
+    headline: "Kia recalls 92,940 Telluride and Soul vehicles because the instrument panel can fail to show speed and warning lights",
+    dateISO: "2026-12-31",
+    dateDisplay: "December 31, 2026",
+    body: [
+      "Kia is recalling 92,940 vehicles in the United States because a software defect can keep the instrument panel from displaying the speedometer, the tire-pressure warning and other safety warning lights. Citizen reported on December 30 that the recall covers certain 2024 Telluride and 2024–2025 Soul models, and that the combined Kia and Nissan software recalls reported that day totaled 289,557 vehicles. Claims Pages, also reporting December 30 and citing the National Highway Traffic Safety Administration (NHTSA), put the Kia figure at the same 92,940 vehicles, with the same type of instrument-panel defect.",
+      "An instrument panel that goes blank takes away the information a driver relies on most: how fast the vehicle is going and whether a safety system is warning about a problem such as low tire pressure. Both reports said dealers will update the instrument panel software free of charge, and that neither Kia nor Nissan had received reports of accidents or injuries tied to these software issues.",
+      "Kia owners do not have to wait for a letter to check. Affected Kia vehicle identification numbers are expected to become searchable on January 6, and until then Kia owners can call 1-800-333-4542, Citizen reported. Checking a VIN on NHTSA.gov is the surest way to confirm whether a specific vehicle is included, because a recall covers only certain vehicles of the named model years, not every one built.",
+      "This recall was reported in the same week as a separate Nissan recall of 196,617 model-year 2026 Kicks and Sentra vehicles over a rearview camera image problem, covered in yesterday's edition below. The two actions are different defects on different vehicles. This story is safety information only."
+    ],
+    source: "Citizen and Claims Pages, citing the National Highway Traffic Safety Administration",
+    sourceDate: "December 30, 2026"
+  },
+  {
+    id: "porsche-electric-718-boxster-gts-debut-2026-12-31",
+    lane: "coming",
+    headline: "Porsche sets February 23, 2027 debut for the electric-only 718 Boxster, and confirms the top version will be called GTS",
+    dateISO: "2026-12-31",
+    dateDisplay: "December 31, 2026",
+    body: [
+      "Porsche has put a date on its next sports car: the new 718 Boxster will be unveiled on February 23, 2027, and it will be sold as an electric model only. InsideEVs reported on December 30 that the debut comes after several delays and development setbacks, and that Porsche confirmed the sportiest version of the car will wear the GTS badge, a name the brand has traditionally reserved for its go-faster models. That confirmation ends reporting that the top trims might still rely on combustion power.",
+      "The GTS name surfaced in a teaser: Porsche showed the rear badging of the 718 GTS in a video about the history of the Boxster, with the lettering on the centrally mounted charging port at the rear. The report said the charging door retracts inside the bumper to reveal a CCS2 port beneath, presumably the connector choice for Europe, with a NACS port expected for the North American market. Those connector details are the report's expectation for North America, not a Porsche announcement.",
+      "Under the body, the layout is unusual for an electric car. Instead of a flat skateboard battery under the floor, the 800-volt pack is mounted behind the seats and in front of the rear wheels, where the gasoline engine of the previous-generation car used to sit — an arrangement the report says enables a lower seating position and a weight distribution similar to a mid-engined car. The new 718 will be rear-wheel drive only, will offer rear-wheel steering, and will get an E-Shift mode that simulates gear changes with steering-wheel paddles, paired with synthesized sounds of a six-cylinder boxer engine.",
+      "Porsche said the top-spec 718 will sprint from zero to 60 miles per hour in less than three seconds and reach a top speed of over 155 miles per hour. What Porsche has not announced is just as clear: power output, battery capacity, driving range and price are all still unannounced, and no price is stated here. This story is news and information only, ahead of the February 23, 2027 reveal."
+    ],
+    source: "InsideEVs, reporting Porsche's confirmation",
+    sourceDate: "December 30, 2026"
+  },
   {
     id: "miami-beach-charter-boat-channel-marker-2026-12-30",
     lane: "central-florida",
